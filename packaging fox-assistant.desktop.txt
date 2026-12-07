@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Fox Desktop Assistant
+Name[bg]=Лисицата (Fox Асистент)
+Comment=Offline-first Linux voice & terminal companion
+Comment[bg]=Офлайн Linux и гласов асистент
+Exec=__EXEC__
+Icon=__ICON__
+Terminal=false
+Categories=Utility;System;
+Keywords=AI;Linux;Voice;Assistant;Offline;
+StartupNotify=true
